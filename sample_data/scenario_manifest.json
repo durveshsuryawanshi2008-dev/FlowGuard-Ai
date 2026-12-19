@@ -1,0 +1,553 @@
+{
+  "generated_at": "2026-12-19T19:18:46",
+  "seed": 2026,
+  "banks": 10,
+  "accounts": 1000,
+  "transactions": 22000,
+  "normal_scenarios": 8,
+  "suspicious_scenarios": [
+    {
+      "scenario_name": "SUSP-FANIN-1",
+      "pattern_type": "multiple_source_collection",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10181",
+        "ACC-10182",
+        "ACC-10183",
+        "ACC-10184",
+        "ACC-10185",
+        "ACC-10186",
+        "ACC-10187"
+      ],
+      "transaction_count": 6,
+      "sample_tx_ids": [
+        "TXN-500001",
+        "TXN-500002",
+        "TXN-500003",
+        "TXN-500004",
+        "TXN-500005",
+        "TXN-500006"
+      ],
+      "description": "5 unrelated feeders pool funds into one collector within 2h, followed by 96% payout."
+    },
+    {
+      "scenario_name": "SUSP-FANIN-2",
+      "pattern_type": "multiple_source_collection",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10188",
+        "ACC-10189",
+        "ACC-10190",
+        "ACC-10191",
+        "ACC-10192",
+        "ACC-10193",
+        "ACC-10194"
+      ],
+      "transaction_count": 6,
+      "sample_tx_ids": [
+        "TXN-500007",
+        "TXN-500008",
+        "TXN-500009",
+        "TXN-500010",
+        "TXN-500011",
+        "TXN-500012"
+      ],
+      "description": "5 unrelated feeders pool funds into one collector within 2h, followed by 96% payout."
+    },
+    {
+      "scenario_name": "SUSP-FANIN-3",
+      "pattern_type": "multiple_source_collection",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10195",
+        "ACC-10196",
+        "ACC-10197",
+        "ACC-10198",
+        "ACC-10199",
+        "ACC-10200",
+        "ACC-10201"
+      ],
+      "transaction_count": 6,
+      "sample_tx_ids": [
+        "TXN-500013",
+        "TXN-500014",
+        "TXN-500015",
+        "TXN-500016",
+        "TXN-500017",
+        "TXN-500018"
+      ],
+      "description": "5 unrelated feeders pool funds into one collector within 2h, followed by 96% payout."
+    },
+    {
+      "scenario_name": "SUSP-RAPID-1",
+      "pattern_type": "rapid_onward",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10203",
+        "ACC-10204"
+      ],
+      "transaction_count": 6,
+      "sample_tx_ids": [
+        "TXN-500019",
+        "TXN-500020",
+        "TXN-500021",
+        "TXN-500022",
+        "TXN-500023",
+        "TXN-500024"
+      ],
+      "description": "Bridge forwards 96% within 22 minutes across 3 repeated bursts."
+    },
+    {
+      "scenario_name": "SUSP-RAPID-2",
+      "pattern_type": "rapid_onward",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10206",
+        "ACC-10207"
+      ],
+      "transaction_count": 6,
+      "sample_tx_ids": [
+        "TXN-500025",
+        "TXN-500026",
+        "TXN-500027",
+        "TXN-500028",
+        "TXN-500029",
+        "TXN-500030"
+      ],
+      "description": "Bridge forwards 96% within 22 minutes across 3 repeated bursts."
+    },
+    {
+      "scenario_name": "SUSP-RAPID-3",
+      "pattern_type": "rapid_onward",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10209",
+        "ACC-10210"
+      ],
+      "transaction_count": 6,
+      "sample_tx_ids": [
+        "TXN-500031",
+        "TXN-500032",
+        "TXN-500033",
+        "TXN-500034",
+        "TXN-500035",
+        "TXN-500036"
+      ],
+      "description": "Bridge forwards 96% within 22 minutes across 3 repeated bursts."
+    },
+    {
+      "scenario_name": "SUSP-RAPID-4",
+      "pattern_type": "rapid_onward",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10212",
+        "ACC-10213"
+      ],
+      "transaction_count": 6,
+      "sample_tx_ids": [
+        "TXN-500037",
+        "TXN-500038",
+        "TXN-500039",
+        "TXN-500040",
+        "TXN-500041",
+        "TXN-500042"
+      ],
+      "description": "Bridge forwards 96% within 22 minutes across 3 repeated bursts."
+    },
+    {
+      "scenario_name": "SUSP-RAPID-5",
+      "pattern_type": "rapid_onward",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10215",
+        "ACC-10216"
+      ],
+      "transaction_count": 6,
+      "sample_tx_ids": [
+        "TXN-500043",
+        "TXN-500044",
+        "TXN-500045",
+        "TXN-500046",
+        "TXN-500047",
+        "TXN-500048"
+      ],
+      "description": "Bridge forwards 96% within 22 minutes across 3 repeated bursts."
+    },
+    {
+      "scenario_name": "SUSP-RAPID-6",
+      "pattern_type": "rapid_onward",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10218",
+        "ACC-10219"
+      ],
+      "transaction_count": 6,
+      "sample_tx_ids": [
+        "TXN-500049",
+        "TXN-500050",
+        "TXN-500051",
+        "TXN-500052",
+        "TXN-500053",
+        "TXN-500054"
+      ],
+      "description": "Bridge forwards 96% within 22 minutes across 3 repeated bursts."
+    },
+    {
+      "scenario_name": "SUSP-DEL2D-1",
+      "pattern_type": "delayed_2d_onward",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10221",
+        "ACC-10222",
+        "ACC-10223"
+      ],
+      "transaction_count": 9,
+      "sample_tx_ids": [
+        "TXN-500055",
+        "TXN-500056",
+        "TXN-500057",
+        "TXN-500058",
+        "TXN-500059",
+        "TXN-500060"
+      ],
+      "description": "Monday \u20b9100k -> Wednesday \u20b996k -> Thursday \u20b990k multi-day delayed relay."
+    },
+    {
+      "scenario_name": "SUSP-DEL2D-2",
+      "pattern_type": "delayed_2d_onward",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10225",
+        "ACC-10226",
+        "ACC-10227"
+      ],
+      "transaction_count": 9,
+      "sample_tx_ids": [
+        "TXN-500064",
+        "TXN-500065",
+        "TXN-500066",
+        "TXN-500067",
+        "TXN-500068",
+        "TXN-500069"
+      ],
+      "description": "Monday \u20b9100k -> Wednesday \u20b996k -> Thursday \u20b990k multi-day delayed relay."
+    },
+    {
+      "scenario_name": "SUSP-DEL2D-3",
+      "pattern_type": "delayed_2d_onward",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10229",
+        "ACC-10230",
+        "ACC-10231"
+      ],
+      "transaction_count": 9,
+      "sample_tx_ids": [
+        "TXN-500073",
+        "TXN-500074",
+        "TXN-500075",
+        "TXN-500076",
+        "TXN-500077",
+        "TXN-500078"
+      ],
+      "description": "Monday \u20b9100k -> Wednesday \u20b996k -> Thursday \u20b990k multi-day delayed relay."
+    },
+    {
+      "scenario_name": "SUSP-DEL2D-4",
+      "pattern_type": "delayed_2d_onward",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10233",
+        "ACC-10234",
+        "ACC-10235"
+      ],
+      "transaction_count": 9,
+      "sample_tx_ids": [
+        "TXN-500082",
+        "TXN-500083",
+        "TXN-500084",
+        "TXN-500085",
+        "TXN-500086",
+        "TXN-500087"
+      ],
+      "description": "Monday \u20b9100k -> Wednesday \u20b996k -> Thursday \u20b990k multi-day delayed relay."
+    },
+    {
+      "scenario_name": "SUSP-DEL5D-1",
+      "pattern_type": "delayed_5d_onward",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10237",
+        "ACC-10238"
+      ],
+      "transaction_count": 6,
+      "sample_tx_ids": [
+        "TXN-500091",
+        "TXN-500092",
+        "TXN-500093",
+        "TXN-500094",
+        "TXN-500095",
+        "TXN-500096"
+      ],
+      "description": "Holds funds 5 days before forwarding 94% across banks (3 waves)."
+    },
+    {
+      "scenario_name": "SUSP-DEL5D-2",
+      "pattern_type": "delayed_5d_onward",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10240",
+        "ACC-10241"
+      ],
+      "transaction_count": 6,
+      "sample_tx_ids": [
+        "TXN-500097",
+        "TXN-500098",
+        "TXN-500099",
+        "TXN-500100",
+        "TXN-500101",
+        "TXN-500102"
+      ],
+      "description": "Holds funds 5 days before forwarding 94% across banks (3 waves)."
+    },
+    {
+      "scenario_name": "SUSP-DEL5D-3",
+      "pattern_type": "delayed_5d_onward",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10243",
+        "ACC-10244"
+      ],
+      "transaction_count": 6,
+      "sample_tx_ids": [
+        "TXN-500103",
+        "TXN-500104",
+        "TXN-500105",
+        "TXN-500106",
+        "TXN-500107",
+        "TXN-500108"
+      ],
+      "description": "Holds funds 5 days before forwarding 94% across banks (3 waves)."
+    },
+    {
+      "scenario_name": "SUSP-COMMON-1",
+      "pattern_type": "common_destination",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10245",
+        "ACC-10246",
+        "ACC-10247",
+        "ACC-10248",
+        "ACC-10249",
+        "ACC-10250",
+        "ACC-10251"
+      ],
+      "transaction_count": 12,
+      "sample_tx_ids": [
+        "TXN-500109",
+        "TXN-500110",
+        "TXN-500111",
+        "TXN-500112",
+        "TXN-500113",
+        "TXN-500114"
+      ],
+      "description": "6 distinct accounts across 6 banks repeatedly send to the same non-merchant destination."
+    },
+    {
+      "scenario_name": "SUSP-COMMON-2",
+      "pattern_type": "common_destination",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10252",
+        "ACC-10253",
+        "ACC-10254",
+        "ACC-10255",
+        "ACC-10256",
+        "ACC-10257",
+        "ACC-10258"
+      ],
+      "transaction_count": 12,
+      "sample_tx_ids": [
+        "TXN-500121",
+        "TXN-500122",
+        "TXN-500123",
+        "TXN-500124",
+        "TXN-500125",
+        "TXN-500126"
+      ],
+      "description": "6 distinct accounts across 6 banks repeatedly send to the same non-merchant destination."
+    },
+    {
+      "scenario_name": "SUSP-CHAIN-1",
+      "pattern_type": "multi_hop_chain",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10259",
+        "ACC-10260",
+        "ACC-10261",
+        "ACC-10262",
+        "ACC-10263"
+      ],
+      "transaction_count": 12,
+      "sample_tx_ids": [
+        "TXN-500133",
+        "TXN-500134",
+        "TXN-500135",
+        "TXN-500136",
+        "TXN-500137",
+        "TXN-500138"
+      ],
+      "description": "5-account cross-bank sequential layering chain."
+    },
+    {
+      "scenario_name": "SUSP-CHAIN-2",
+      "pattern_type": "multi_hop_chain",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10264",
+        "ACC-10265",
+        "ACC-10266",
+        "ACC-10267",
+        "ACC-10268"
+      ],
+      "transaction_count": 12,
+      "sample_tx_ids": [
+        "TXN-500145",
+        "TXN-500146",
+        "TXN-500147",
+        "TXN-500148",
+        "TXN-500149",
+        "TXN-500150"
+      ],
+      "description": "5-account cross-bank sequential layering chain."
+    },
+    {
+      "scenario_name": "SUSP-CHAIN-3",
+      "pattern_type": "multi_hop_chain",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10269",
+        "ACC-10270",
+        "ACC-10271",
+        "ACC-10272",
+        "ACC-10273"
+      ],
+      "transaction_count": 12,
+      "sample_tx_ids": [
+        "TXN-500157",
+        "TXN-500158",
+        "TXN-500159",
+        "TXN-500160",
+        "TXN-500161",
+        "TXN-500162"
+      ],
+      "description": "5-account cross-bank sequential layering chain."
+    },
+    {
+      "scenario_name": "SUSP-RING-1",
+      "pattern_type": "circular_pattern",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10274",
+        "ACC-10275",
+        "ACC-10276",
+        "ACC-10277"
+      ],
+      "transaction_count": 12,
+      "sample_tx_ids": [
+        "TXN-500169",
+        "TXN-500170",
+        "TXN-500171",
+        "TXN-500172",
+        "TXN-500173",
+        "TXN-500174"
+      ],
+      "description": "4-account cross-bank directed circular loop (3 waves)."
+    },
+    {
+      "scenario_name": "SUSP-RING-2",
+      "pattern_type": "circular_pattern",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10278",
+        "ACC-10279",
+        "ACC-10280",
+        "ACC-10281",
+        "ACC-10282"
+      ],
+      "transaction_count": 15,
+      "sample_tx_ids": [
+        "TXN-500181",
+        "TXN-500182",
+        "TXN-500183",
+        "TXN-500184",
+        "TXN-500185",
+        "TXN-500186"
+      ],
+      "description": "5-account cross-bank directed circular loop (3 waves)."
+    },
+    {
+      "scenario_name": "SUSP-RING-3",
+      "pattern_type": "circular_pattern",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10283",
+        "ACC-10284",
+        "ACC-10285",
+        "ACC-10286"
+      ],
+      "transaction_count": 12,
+      "sample_tx_ids": [
+        "TXN-500196",
+        "TXN-500197",
+        "TXN-500198",
+        "TXN-500199",
+        "TXN-500200",
+        "TXN-500201"
+      ],
+      "description": "4-account cross-bank directed circular loop (3 waves)."
+    },
+    {
+      "scenario_name": "SUSP-PARTIAL-1",
+      "pattern_type": "partial_distribution",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10287",
+        "ACC-10289",
+        "ACC-10290",
+        "ACC-10291",
+        "ACC-10292"
+      ],
+      "transaction_count": 5,
+      "sample_tx_ids": [
+        "TXN-500208",
+        "TXN-500209",
+        "TXN-500210",
+        "TXN-500211",
+        "TXN-500212"
+      ],
+      "description": "1 incoming \u20b9160k split across 4 partial outgoing transfers over 2 days."
+    },
+    {
+      "scenario_name": "SUSP-PARTIAL-2",
+      "pattern_type": "partial_distribution",
+      "is_suspicious": 1,
+      "accounts": [
+        "ACC-10293",
+        "ACC-10295",
+        "ACC-10296",
+        "ACC-10297",
+        "ACC-10298"
+      ],
+      "transaction_count": 5,
+      "sample_tx_ids": [
+        "TXN-500213",
+        "TXN-500214",
+        "TXN-500215",
+        "TXN-500216",
+        "TXN-500217"
+      ],
+      "description": "1 incoming \u20b9160k split across 4 partial outgoing transfers over 2 days."
+    }
+  ]
+}

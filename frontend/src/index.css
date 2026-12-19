@@ -1,0 +1,269 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #f8fafc;
+    color: #0f172a;
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f1f5f9;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+  }
+}
+
+@layer components {
+  .fg-panel {
+    @apply rounded-lg border border-slate-200 bg-white shadow-[0_1px_2px_rgba(15,23,42,0.04)];
+  }
+  .fg-panel-hover {
+    @apply transition-shadow duration-150 hover:border-slate-300 hover:shadow-[0_4px_12px_rgba(15,23,42,0.06)];
+  }
+  .fg-input {
+    @apply rounded-md border border-slate-300 bg-white px-3 py-1.5 text-sm text-slate-900 placeholder-slate-400 outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-100;
+  }
+  .fg-select {
+    @apply rounded-md border border-slate-300 bg-white px-3 py-1.5 text-sm text-slate-800 outline-none transition focus:border-blue-600 focus:ring-2 focus:ring-blue-100;
+  }
+  .fg-btn-primary {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-md bg-blue-600 px-3.5 py-2 text-sm font-medium text-white shadow-sm transition hover:bg-blue-700 active:bg-blue-800 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .fg-btn-secondary {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-md border border-slate-300 bg-white px-3.5 py-2 text-sm font-medium text-slate-700 shadow-sm transition hover:bg-slate-50 hover:text-slate-900 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .fg-btn-danger {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-md border border-red-200 bg-red-50 px-3.5 py-2 text-sm font-medium text-red-700 transition hover:bg-red-100 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+}
+
+/* React Flow clean light theme */
+.react-flow__attribution {
+  display: none !important;
+}
+.react-flow__controls {
+  border: 1px solid #e2e8f0 !important;
+  background: #ffffff !important;
+  border-radius: 8px !important;
+  overflow: hidden !important;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08) !important;
+}
+.react-flow__controls-button {
+  background: #ffffff !important;
+  border-bottom: 1px solid #f1f5f9 !important;
+  color: #334155 !important;
+  fill: #334155 !important;
+}
+.react-flow__controls-button:hover {
+  background: #eff6ff !important;
+  fill: #2563eb !important;
+}
+.react-flow__minimap {
+  background: #f8fafc !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 8px !important;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.animate-fade-in {
+  animation: fadeIn 0.2s ease-out;
+}
+
+/* Global clean light-mode compatibility for any legacy dark utility classes inside sub-pages */
+.fg-light-scope .bg-navy-950,
+.fg-light-scope .bg-navy-950\/90,
+.fg-light-scope .bg-navy-950\/85,
+.fg-light-scope .bg-navy-950\/80,
+.fg-light-scope .bg-navy-950\/75,
+.fg-light-scope .bg-navy-950\/70,
+.fg-light-scope .bg-navy-950\/60,
+.fg-light-scope .bg-navy-950\/50 {
+  background-color: #f8fafc !important;
+}
+.fg-light-scope .bg-navy-900,
+.fg-light-scope .bg-navy-900\/95,
+.fg-light-scope .bg-navy-900\/90,
+.fg-light-scope .bg-navy-900\/85,
+.fg-light-scope .bg-navy-900\/80,
+.fg-light-scope .bg-navy-900\/70 {
+  background-color: #ffffff !important;
+}
+.fg-light-scope .bg-navy-850,
+.fg-light-scope .bg-navy-850\/90,
+.fg-light-scope .bg-navy-850\/60,
+.fg-light-scope .bg-navy-800,
+.fg-light-scope .bg-navy-800\/80,
+.fg-light-scope .bg-navy-800\/60,
+.fg-light-scope .hover\:bg-navy-800\/60:hover,
+.fg-light-scope .hover\:bg-navy-800\/55:hover,
+.fg-light-scope .hover\:bg-navy-800\/50:hover,
+.fg-light-scope .hover\:bg-navy-800\/40:hover,
+.fg-light-scope .hover\:bg-navy-800\/35:hover {
+  background-color: #f1f5f9 !important;
+}
+.fg-light-scope .border-slate-800,
+.fg-light-scope .border-slate-800\/80,
+.fg-light-scope .border-slate-800\/70,
+.fg-light-scope .border-slate-800\/60,
+.fg-light-scope .border-slate-700,
+.fg-light-scope .border-slate-700\/80,
+.fg-light-scope .divide-slate-800\/70 > :not([hidden]) ~ :not([hidden]),
+.fg-light-scope .divide-slate-800\/60 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #e2e8f0 !important;
+}
+.fg-light-scope .text-white {
+  color: #0f172a !important;
+}
+.fg-light-scope .text-slate-100,
+.fg-light-scope .text-slate-200 {
+  color: #1e293b !important;
+}
+.fg-light-scope .text-slate-300 {
+  color: #334155 !important;
+}
+.fg-light-scope .text-slate-400 {
+  color: #64748b !important;
+}
+.fg-light-scope .text-slate-500 {
+  color: #64748b !important;
+}
+.fg-light-scope .text-cyan-300,
+.fg-light-scope .text-cyan-400,
+.fg-light-scope .text-sky-200,
+.fg-light-scope .text-sky-300 {
+  color: #1d4ed8 !important;
+}
+.fg-light-scope .text-emerald-200,
+.fg-light-scope .text-emerald-300,
+.fg-light-scope .text-emerald-400 {
+  color: #047857 !important;
+}
+.fg-light-scope .text-rose-200,
+.fg-light-scope .text-rose-300,
+.fg-light-scope .text-rose-400 {
+  color: #b91c1c !important;
+}
+.fg-light-scope .text-amber-200,
+.fg-light-scope .text-amber-300,
+.fg-light-scope .text-amber-400 {
+  color: #b45309 !important;
+}
+.fg-light-scope .text-blue-300,
+.fg-light-scope .text-indigo-300 {
+  color: #1d4ed8 !important;
+}
+.fg-light-scope .text-violet-300 {
+  color: #6d28d9 !important;
+}
+.fg-light-scope .bg-cyan-500\/10,
+.fg-light-scope .bg-cyan-500\/12,
+.fg-light-scope .bg-cyan-500\/15,
+.fg-light-scope .bg-cyan-500\/20,
+.fg-light-scope .bg-sky-500\/10,
+.fg-light-scope .bg-blue-500\/15 {
+  background-color: #eff6ff !important;
+}
+.fg-light-scope .border-cyan-500\/25,
+.fg-light-scope .border-cyan-500\/30,
+.fg-light-scope .border-cyan-500\/35,
+.fg-light-scope .border-cyan-500\/40,
+.fg-light-scope .border-cyan-500\/50,
+.fg-light-scope .border-sky-500\/25 {
+  border-color: #bfdbfe !important;
+}
+.fg-light-scope .bg-rose-500\/5,
+.fg-light-scope .bg-rose-500\/10,
+.fg-light-scope .bg-rose-500\/15,
+.fg-light-scope .bg-rose-500\/20 {
+  background-color: #fef2f2 !important;
+}
+.fg-light-scope .border-rose-500\/25,
+.fg-light-scope .border-rose-500\/30,
+.fg-light-scope .border-rose-500\/35,
+.fg-light-scope .border-rose-500\/40 {
+  border-color: #fecaca !important;
+}
+.fg-light-scope .bg-emerald-500\/10,
+.fg-light-scope .bg-emerald-500\/15 {
+  background-color: #ecfdf5 !important;
+}
+.fg-light-scope .border-emerald-500\/30,
+.fg-light-scope .border-emerald-500\/35,
+.fg-light-scope .border-emerald-500\/40 {
+  border-color: #a7f3d0 !important;
+}
+.fg-light-scope .bg-amber-500\/10,
+.fg-light-scope .bg-amber-500\/15 {
+  background-color: #fffbeb !important;
+}
+.fg-light-scope .border-amber-500\/25,
+.fg-light-scope .border-amber-500\/30,
+.fg-light-scope .border-amber-500\/35,
+.fg-light-scope .border-amber-500\/40 {
+  border-color: #fde68a !important;
+}
+.fg-light-scope .bg-violet-500\/15 {
+  background-color: #f5f3ff !important;
+}
+.fg-light-scope .border-violet-500\/30,
+.fg-light-scope .border-violet-500\/35,
+.fg-light-scope .border-violet-500\/40 {
+  border-color: #ddd6fe !important;
+}
+.fg-light-scope .bg-slate-800,
+.fg-light-scope .bg-slate-800\/80,
+.fg-light-scope .bg-slate-800\/90 {
+  background-color: #f1f5f9 !important;
+}
+.fg-light-scope .bg-gradient-to-r {
+  background-image: none !important;
+  background-color: #ffffff !important;
+}
+.fg-light-scope .fg-btn-primary,
+.fg-light-scope .fg-btn-primary * {
+  color: #ffffff !important;
+}
+.fg-light-scope .fg-btn-danger,
+.fg-light-scope .fg-btn-danger * {
+  color: #b91c1c !important;
+}
+.fg-light-scope .react-flow__node .text-white {
+  color: #0f172a !important;
+}
+.fg-light-scope .bg-cyan-950\/85,
+.fg-light-scope .bg-cyan-950\/90,
+.fg-light-scope .bg-sky-950\/80 {
+  background-color: #eff6ff !important;
+}
+.fg-light-scope .bg-rose-950\/85 {
+  background-color: #fef2f2 !important;
+}
+.fg-light-scope .bg-amber-950\/80 {
+  background-color: #fffbeb !important;
+}
+.fg-light-scope .bg-slate-950\/70,
+.fg-light-scope .bg-slate-950\/75 {
+  background-color: rgba(15, 23, 42, 0.35) !important;
+}

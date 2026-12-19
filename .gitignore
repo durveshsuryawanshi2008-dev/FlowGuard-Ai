@@ -1,0 +1,70 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Databases (SQLite runtime files — auto-initialized on first start)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Generated ML Model Binaries (reproducible via POST /api/model/train)
+backend/models/*.joblib
+*.pkl
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+dist/
+build/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+*.local
+*.tsbuildinfo
+coverage/
+
+# Environment Variables, Credentials & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+secrets.*
+credentials.*
+
+# Logs & Temporary Files
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+
+# Duplicate Compressed Archives (extracted demo CSVs in sample_data/ are kept)
+*.tgz
+*.tar.gz
+*.zip
+
+# IDE & OS Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
